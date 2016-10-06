@@ -2,7 +2,7 @@ Welcome to the funky-math-problem-solver wiki!
 
 ## Help Information
 ```shell
-dennis@dennis-laptop:~$  fmps --help
+dennis@dennis-laptop:~$ fmps --help
   fmps {OPTIONS} [rules...]
 
     solves the new funky math problem found in uWaterloo mathNEWS publication.
@@ -27,6 +27,11 @@ dennis@dennis-laptop:~$  fmps --help
       -h, --help                        Display this help text
       --version                         Show the program version
       -s[size], --size=[size]           Set the size of the grid
+      -a, --all                         Find all solutions, not just the first
+      -c, --count                       Only count the solutions, do not print
+                                        them
+      -m, --metrics                     Output some metrics about the
+                                        solution(s)
       rules...                          The list of constraints/rules
       "--" can be used to terminate flag options and force all following
       arguments to be treated as positional options
